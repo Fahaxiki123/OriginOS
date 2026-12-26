@@ -1,0 +1,111 @@
+{
+  "Schema": "FahaOS.desktop-packages.1",
+  "Folder": "常用软件安装包",
+  "Files": [
+    {
+      "Name": "01 7-Zip 解压工具.exe",
+      "Length": 1659704,
+      "SHA256": "9B697F65ECC2D9B0152F5EE96D72DDE522A7827690349D9307935DACF40F42EC",
+      "Id": "7zip",
+      "Version": "26.06"
+    },
+    {
+      "Name": "02 WPS Office.exe",
+      "Length": 314032464,
+      "SHA256": "72F900ABEB2B4F7B07CB2A33384E0B18652EC558B8109CB6EBA00195C8F1CD61",
+      "Id": "wps",
+      "Version": "12.1.0.30321"
+    },
+    {
+      "Name": "03 微信.exe",
+      "Length": 259076048,
+      "SHA256": "AC3D723A8CA002CC042673B77981A3A3A5B902ABCAD202073A7060248529E158",
+      "Id": "weixin",
+      "Version": "4.2.1.1000"
+    },
+    {
+      "Name": "04 企业微信.exe",
+      "Length": 684834384,
+      "SHA256": "5F5555B9607C4D36AF67B8B66EABB49E7E2917A17D6DB6C19956C609AE8F3B27",
+      "Id": "wecom",
+      "Version": "5.0.16.6016"
+    },
+    {
+      "Name": "05 QQ.exe",
+      "Length": 334442672,
+      "SHA256": "5CD7C13E36B391F88B2AD272FA870D74F476135B64244844EC0AD7AC7B411B48",
+      "Id": "qq",
+      "Version": "9.9.37.54395-add8ace5"
+    },
+    {
+      "Name": "06 LeafTab.exe",
+      "Length": 619008,
+      "SHA256": "13F40FA5577C5B17F71C3E7F6694D6DD197E1D46944227CBD603FEE3EA76C5B4",
+      "Id": "leaftab",
+      "Version": "0.10.0"
+    },
+    {
+      "Name": "07 Git.exe",
+      "Length": 75244576,
+      "SHA256": "4666C08263A3D9E2B2631CC27A4B4B4FAC67CE9815470B8FE10219DC09BD8B1F",
+      "Id": "git",
+      "Version": "2.56.1.2"
+    },
+    {
+      "Name": "08 TortoiseGit.msi",
+      "Length": 18571264,
+      "SHA256": "3DB58AEB1699310FD66F669C5E21ACD766C95A569C32460395628BC9904C77AC",
+      "Id": "tortoisegit",
+      "Version": "2.19.3.0"
+    },
+    {
+      "Name": "09 Node.js.msi",
+      "Length": 36802560,
+      "SHA256": "23756B66F3818EC4A8EEB205EB7088C9559B126444CB1F63351BBE9DCE78FF82",
+      "Id": "node",
+      "Version": "26.15.1"
+    },
+    {
+      "Name": "10 VS Code.exe",
+      "Length": 261851472,
+      "SHA256": "D83D74EA0A886445C3860B73C7D4CA2EE8C346E89540F0419B4E122F9BB8F4DA",
+      "Id": "vscode",
+      "Version": "1.151.1"
+    },
+    {
+      "Name": "11 网易云音乐.exe",
+      "Length": 167019672,
+      "SHA256": "9CB227292FDD99BCAC2A46D00C64A822071FE46F3CE5F12E9DE841A5D133C4E6",
+      "Id": "music",
+      "Version": "3.1.45.205680"
+    },
+    {
+      "Name": "12 Steam（安装需联网）.exe",
+      "Length": 2380800,
+      "SHA256": "7D3654531C32D941B8CAE81C4137FC542172BFA9635F169CB392F245A0A12BCB",
+      "Id": "steam",
+      "Version": "2.10.91.91"
+    },
+    {
+      "Name": "13 WeGame（安装需联网）.exe",
+      "Length": 7266616,
+      "SHA256": "0948BECA682116A643629C93FF787D2602B599B4CA1C586D8B2C02A7F4EF6D26",
+      "Id": "wegame",
+      "Version": "7.06.27.1446"
+    },
+    {
+      "Name": "14 UU 远程.exe",
+      "Length": 100798904,
+      "SHA256": "52CA915CB25844447488DE2E47F8E403AD967AEC059B41A56E038FFC5BEFB3B8",
+      "Id": "uu",
+      "Version": "4.52.0.7792"
+    },
+    {
+      "Name": "15 火绒安全软件.exe",
+      "Length": 72267576,
+      "SHA256": "E5326A044F27161FFD4C2F9576CE7779235714E2E9C4D92A0A749592D84F579A",
+      "Id": "huorong",
+      "Version": "6.0.13.5"
+    }
+  ]
+}

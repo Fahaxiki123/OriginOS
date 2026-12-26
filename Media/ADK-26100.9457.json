@@ -1,0 +1,1076 @@
+[
+  {
+    "name": "7e6e508fe7702607bff0b24b764e4990.cab",
+    "sha256": "56A70D7E9609D84D7FC8C87DEF6B8159DAE01B8EDF6FE863229EEB0180AB2AF7",
+    "files": [
+      {
+        "name": "amd64\\DISM\\zh-tw\\siloedpackageprovider.dll.mui",
+        "entry": "fil10629605047f88042483d018c9ec7360",
+        "size": 6144,
+        "sha256": "4030B1F7A963EAC8D0439F9D0D8C81ACB7DAF7D936F2A44FB00B90D53F4C65CC"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\siloedpackageprovider.dll.mui",
+        "entry": "fil10a53f73dfbab89ec1b09e83117224e1",
+        "size": 6144,
+        "sha256": "68D0C6CF08770F8774C8A286F4E2AB2B2B636A9A49135E36E780ADC250F16601"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\siloedpackageprovider.dll.mui",
+        "entry": "fil200885fcdb70b764d20b41e6fa34d77b",
+        "size": 6144,
+        "sha256": "C37434D741E469C58AE8B546D7B77F671274028115D49491F03AE555C6976FB5"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\siloedpackageprovider.dll.mui",
+        "entry": "fil687d6dad0032a39f4f868061d198a7f7",
+        "size": 6144,
+        "sha256": "2E8D45936FAC75673F28C01BA217DE7319F30F64A839F9D1A42007A4123C3024"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\siloedpackageprovider.dll.mui",
+        "entry": "fil9eb6be42a02a8a74f9805f0f831fc8b2",
+        "size": 6144,
+        "sha256": "9403994AC9DC2878E5064536D207E0189D70CC1E1CE382469F331C4F76FF21F1"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\siloedpackageprovider.dll.mui",
+        "entry": "filc3fe6b5230241df1d0fde7f075f01cb3",
+        "size": 6144,
+        "sha256": "D810F922492EDD0B9418AF61DC94DC118F5A89BCAF0BA7A668C3BA5F790F7134"
+      },
+      {
+        "name": "amd64\\DISM\\ru-ru\\siloedpackageprovider.dll.mui",
+        "entry": "fild1e81d0b544b123950ef04361ff1eb4d",
+        "size": 6144,
+        "sha256": "A31FCF4D9B40772A4E00F50877C2A919D040DF595E2C92AFC409549AF5063587"
+      },
+      {
+        "name": "amd64\\DISM\\ja-jp\\siloedpackageprovider.dll.mui",
+        "entry": "file74677b91dc9cc86e07f0392174fe424",
+        "size": 6144,
+        "sha256": "C93EBE79DF2D7EB21153309A5BB927D96CC78D7B39FA1BF81A7914403039E1D9"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\siloedpackageprovider.dll.mui",
+        "entry": "file7646c8e3699a3ef580df65c5f3fabbd",
+        "size": 6144,
+        "sha256": "800D9A7AB462598ADF4400DD38BE66E7CD305B49954957F45BB868FAA0F7D3AB"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\siloedpackageprovider.dll.mui",
+        "entry": "fileba782597c58c45b46a82c5bcc0840ac",
+        "size": 6144,
+        "sha256": "3929039F6BED0381598923928BFD5E4F1A9E100DD42F429AD39BF2FDBC7C7366"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\siloedpackageprovider.dll.mui",
+        "entry": "filec13dfc1d5d0c25b6b97b42f1654d0f1",
+        "size": 6144,
+        "sha256": "D2C7F0C605BB9D18144134D8773FB4A96345C19189D2B7FC81B94ED42DD85C2E"
+      }
+    ]
+  },
+  {
+    "name": "831d004a8f355684ab94810176e8d4ec.cab",
+    "sha256": "D032F933F34435A76FE78AE78E371CB00D89EA616C9F83F1FA9EA5EA3985A8B6",
+    "files": [
+      {
+        "name": "amd64\\DISM\\siloedpackageprovider.dll",
+        "entry": "fil0427d89cc7be22ef4ab93e42290e175d",
+        "size": 141736,
+        "sha256": "795AC6F5F8AD0B37FEF3620DA33FD25222F2694326D182F23F91CCB5458C4550"
+      }
+    ]
+  },
+  {
+    "name": "8624feeaa6661d6216b5f27da0e30f65.cab",
+    "sha256": "6CD116C305A42AC4375881F9ADDD4B301DBD314B246C4FCF3922CF64DAEADBC8",
+    "files": [
+      {
+        "name": "amd64\\DISM\\ja-jp\\wimgapi.dll.mui",
+        "entry": "fil07c0b0e03a282cec7eeff620914cb470",
+        "size": 10752,
+        "sha256": "EC9F3BBC463F268058C8993D55C82A29A5CE62E6346093E7A9014571549F765F"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\wimgapi.dll.mui",
+        "entry": "fil2d338f3c49ef6c9840a1aabd4593925f",
+        "size": 20480,
+        "sha256": "DDBAA924FA935F8CA0F58D07EE0369854FDEC1335C293EBD139CC369C6673BE1"
+      },
+      {
+        "name": "amd64\\DISM\\zh-tw\\wimgapi.dll.mui",
+        "entry": "fil5667e7cd4fd8a42e89652ea4ec2b3ea0",
+        "size": 7680,
+        "sha256": "F5F92D1D9A76619619A758A9E0CB060A8D5575AA26DE5DA98A33EF974F968A51"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\wimgapi.dll.mui",
+        "entry": "fil5c977e880f7f7ac861e65967eb55bb95",
+        "size": 17920,
+        "sha256": "5A4C695F13925A4F4DE05885C35897323DE6D656FBCC9F799B492C3F897006CF"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\wimgapi.dll.mui",
+        "entry": "fila8fbf36099ced48cb5c953ed5f8bfba6",
+        "size": 19456,
+        "sha256": "24EAC0C9F605D08C15A1CDF3486E54EC3D25225F93AC897D49975C53017DB53D"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\wimgapi.dll.mui",
+        "entry": "filb3b938e3e11fe7c0b9563fbd53e5128b",
+        "size": 7680,
+        "sha256": "37A0E9E15A22276A964B4FCEBDAD9A74981BE652C111A0F265933402D471BCA5"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\wimgapi.dll.mui",
+        "entry": "filde9afefaa42125eae13683af865e36b4",
+        "size": 10240,
+        "sha256": "52BC6117497509583CF94E83A05DDC46E691DEAF88E0EA2B2BF753ABB9583D17"
+      },
+      {
+        "name": "amd64\\DISM\\ru-ru\\wimgapi.dll.mui",
+        "entry": "fildf4522c241fb4db2c542bb7eb5527ddc",
+        "size": 17408,
+        "sha256": "BDF511B44588E6E42C65871887F7A198AD00D2C71BB56BA669B992FCEBA0E519"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\wimgapi.dll.mui",
+        "entry": "file09aa3647a272d2f6c72027cb3a5dfd4",
+        "size": 18432,
+        "sha256": "DDE4A3AE6A6E5D7D9FF1E3A7A90E088BF86E00312DE44AD9D9E21C43BD0EA27B"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\wimgapi.dll.mui",
+        "entry": "file23d7e7d3c43b4eec1f4488d28a5f1bc",
+        "size": 17920,
+        "sha256": "96ED4B8121FE71C089AA3C95B1101CE26BEB0D9F5DD52AAA934BD2A76E5935B7"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\wimgapi.dll.mui",
+        "entry": "file7bf8c0d634293405b38e624668ce2a6",
+        "size": 16384,
+        "sha256": "2581C333B8277BF0EC870FDE1D72B762961DBEAC6C136674E9251E0E4AB6275F"
+      }
+    ]
+  },
+  {
+    "name": "a7eb3390a15bcd2c80a978c75f2dcc4f.cab",
+    "sha256": "AC1DDD9C95613DE665F17F779754C263DDE1A961450551EECB3F4BF70DA95DE7",
+    "files": [
+      {
+        "name": "amd64\\DISM\\dism.exe",
+        "entry": "fil5df4699ae9e87b34e1bba2136121ea7e",
+        "size": 334272,
+        "sha256": "D1C3112796A419A9ABB4EA6163ECFD50204C4868628F2EFCB3BFF74EA7F2B8C4"
+      },
+      {
+        "name": "amd64\\DISM\\dism.Format.ps1xml",
+        "entry": "filffc75e13d6cd5caaca65765510bf8d50",
+        "size": 27404,
+        "sha256": "3DEDAD2E97A73EC903D228B363D7EBFFB3350A72B267B8447C55EACAEA5ACD7B"
+      },
+      {
+        "name": "amd64\\DISM\\dism.psd1",
+        "entry": "filc2ae17f886791fd1ae47c16bc3c6a170",
+        "size": 3743,
+        "sha256": "3D68D584568BF8928CA5F2F4E04822A0C806DFFAD0A64ACB9E71AF573E55B0BA"
+      },
+      {
+        "name": "amd64\\DISM\\dism.psm1",
+        "entry": "fil12ddaade2166e11368fa9861bdb13704",
+        "size": 16828,
+        "sha256": "78897834080131FBEB3F368F4EFB78B0A42A858DC5192949139301F86585B552"
+      },
+      {
+        "name": "amd64\\DISM\\dism.Types.ps1xml",
+        "entry": "filee8a3d4167cd6dd4302de1321dce38d1",
+        "size": 20378,
+        "sha256": "79DED6BBD74C833BB715B33687FE1CA9EFF8A769A7938EC3C81935530E042749"
+      },
+      {
+        "name": "amd64\\DISM\\dismapi.dll",
+        "entry": "file1467cef9b504782cdf6e4e203275454",
+        "size": 1337768,
+        "sha256": "081192A3E4DF9BC6DDC9C12BDF061D8A0DF31C3515FC3E32B2E4DFB1D9CFF45C"
+      },
+      {
+        "name": "amd64\\DISM\\dismcore.dll",
+        "entry": "fil29a5cb24b27b5cacc29dd1b9e93f60bc",
+        "size": 543160,
+        "sha256": "540E6F586B0A21C6F3ECD7D6AB85A9AE78631DCFC8876527B99674AB39B47A3F"
+      },
+      {
+        "name": "amd64\\DISM\\dismcoreps.dll",
+        "entry": "fil46c001e61736775ceb28dc21d42dc139",
+        "size": 240080,
+        "sha256": "10F78C6F34D5CF805F49230CB6F32C06C7454036FFE249AB4DEF2D74E6199FB7"
+      },
+      {
+        "name": "amd64\\DISM\\dismprov.dll",
+        "entry": "fil36e598a8fd9aee7b4ac8620ddd36cb08",
+        "size": 350648,
+        "sha256": "B15422502F02A0D02B7E714068C94FFEF793085AED243E5268DAC92E93B52505"
+      },
+      {
+        "name": "amd64\\DISM\\ffuprovider.dll",
+        "entry": "fil115b6a04b0f064d0666d190061f7d8fc",
+        "size": 739784,
+        "sha256": "0AA76E29E3E179491E08412CCC1F6EC061A8F586445234915F8A07FDCDDC4B54"
+      },
+      {
+        "name": "amd64\\DISM\\folderprovider.dll",
+        "entry": "fil8bcd27caf06f979ab8d9dfa9b7fbe3bf",
+        "size": 96680,
+        "sha256": "BD71ACC3013C36C1BB313AF3ADEEF146603B11BB016D708155F0E280C54FA0A5"
+      },
+      {
+        "name": "amd64\\DISM\\imagingprovider.dll",
+        "entry": "fil2051206e8159d97acbeca53b2c6b0ae4",
+        "size": 248272,
+        "sha256": "99F8BF3EAFCAB3D9C4527B8F8F5CAF261529D1D8FA56E6A50F8CD8000B10D388"
+      },
+      {
+        "name": "amd64\\DISM\\logprovider.dll",
+        "entry": "file631ed944f2cd40f21aaade0b9273762",
+        "size": 240056,
+        "sha256": "C783DCF1CFFA87822D058A3C7C6DE188E58E278A585065821589B1607FB4907B"
+      },
+      {
+        "name": "amd64\\DISM\\Microsoft.Dism.Powershell.dll",
+        "entry": "fil04bc0d3879473c96270c5dbc1a892e6a",
+        "size": 644552,
+        "sha256": "EAF738251D1A4AD3D4FBFF050EB6F1BEC7EBAEB60CF331CA0D69081816413181"
+      },
+      {
+        "name": "amd64\\DISM\\pkgmgr.exe",
+        "entry": "fil1c879bd0f5001fe0610ca0e8afe3b303",
+        "size": 313768,
+        "sha256": "11CF60CBA083CA6E4A782007641E8A01EE534C9E8DE45927CF04447E32F41615"
+      },
+      {
+        "name": "amd64\\DISM\\vhdprovider.dll",
+        "entry": "fil8175a3c715d1482ce03631c5035fc233",
+        "size": 600488,
+        "sha256": "03C004C8A33444B9268BBB11616E8DA9019554E64E1773D54595D8AB6B83CF65"
+      },
+      {
+        "name": "amd64\\DISM\\wimprovider.dll",
+        "entry": "fil23b7bb6723efd36fe466cd8fb59675a7",
+        "size": 698824,
+        "sha256": "A874E63F956F2B7EEEA3C89BB31B2BADF1A2D461DB826B090818694071C4F72B"
+      },
+      {
+        "name": "amd64\\DISM\\ssshim.dll",
+        "entry": "fil4b70f9579a26a772fabf39372c923657",
+        "size": 166328,
+        "sha256": "595D7C8C67463F87CD36862A57361AAFACBA3D80C77B2DB9DA2487A188340FFF"
+      }
+    ]
+  },
+  {
+    "name": "abbeaf25720d61b6b6339ada72bdd038.cab",
+    "sha256": "CB414EFB400882578716D1475888EB2C95621A6801611E35B0E1F22EB4314759",
+    "files": [
+      {
+        "name": "amd64\\DISM\\ru-ru\\dism.exe.mui",
+        "entry": "fil0738659a8f7434b672786ec253b47ef4",
+        "size": 32256,
+        "sha256": "E07FF2C7536D0E22441A5690502342BB9900C8B2DB587698BF1C16CFCADCF1FD"
+      },
+      {
+        "name": "amd64\\DISM\\ru-ru\\dismapi.dll.mui",
+        "entry": "fil073027846f11ca5e2b45794519a1df16",
+        "size": 5120,
+        "sha256": "846AD71108291181CFE9FEE8AFE8ED7A9BE73BFF054B48AF8A3B92D873CB38C4"
+      },
+      {
+        "name": "amd64\\DISM\\ru-ru\\dismcore.dll.mui",
+        "entry": "filf60453450be9ed172f9f3ac1f25555d5",
+        "size": 7680,
+        "sha256": "D104D9F69D217D6818BB41975CFE95CF7465B8DBD797EC0BD2C1336CB3134C9B"
+      },
+      {
+        "name": "amd64\\DISM\\ru-ru\\dismprov.dll.mui",
+        "entry": "fil5c85aa8befb59c9c9e69b7640133eb0d",
+        "size": 2560,
+        "sha256": "3D517432E7E73E56F7233FC97AF33F1E96AC734F056F4902AFCBE31A174F732D"
+      },
+      {
+        "name": "amd64\\DISM\\ru-ru\\ffuprovider.dll.mui",
+        "entry": "fildbbb3c53d269851719f63eed0c386c6c",
+        "size": 10240,
+        "sha256": "C344AF9C795124BCABE73516040E9FCA77758B1EE2168AF2CC26749982A45CAD"
+      },
+      {
+        "name": "amd64\\DISM\\ru-ru\\folderprovider.dll.mui",
+        "entry": "fil001f753c2a24b7b01d6cada30c87e213",
+        "size": 2560,
+        "sha256": "FDABCDD882B72A1B33594BF9C2BCC9A87B70AF230F98E823B2EDCC8C0F1BF005"
+      },
+      {
+        "name": "amd64\\DISM\\ru-ru\\imagingprovider.dll.mui",
+        "entry": "fil4eeed9471f38861f06107fe03955638a",
+        "size": 20480,
+        "sha256": "DC343CD4A80BB52D687334C62F0FA6FEE3020E1CD8BBF944AFE1A9BDF8EE82C3"
+      },
+      {
+        "name": "amd64\\DISM\\ru-ru\\logprovider.dll.mui",
+        "entry": "file51aaebc06bebdb561bf85817c701b2f",
+        "size": 6656,
+        "sha256": "01F7B8239D7108348B9D7224EAD378B5D67B8CECFD01E97A710CC1014543239E"
+      },
+      {
+        "name": "amd64\\DISM\\ru-ru\\VHDProvider.dll.mui",
+        "entry": "fil0b61f198d355eee6c5359ca595bc5b56",
+        "size": 8704,
+        "sha256": "0384FBE226516E6F6EE49C14A57AF49F3D8C000D51CF76474541113B6328CD96"
+      },
+      {
+        "name": "amd64\\DISM\\ru-ru\\wimprovider.dll.mui",
+        "entry": "fil3ef717901086e85de902105149f6e419",
+        "size": 30208,
+        "sha256": "9B80BAB1E5B86CF107454E2F144025FF471C46525BFAE1A15636E84B33DAE222"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\dism.exe.mui",
+        "entry": "fil86cc1953fc27d8cafbccdaffbe26739f",
+        "size": 33792,
+        "sha256": "E2CBE1AACF437C4FD583E2699343BF993366744F5951DF91FE16198BC7800EEB"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\dismapi.dll.mui",
+        "entry": "fila28c82c6f9bf76792e7d750078ee8e5d",
+        "size": 5120,
+        "sha256": "5B5E0BC4BB8506770EFAAE2AE762F321D384B4F4F0D2C2C772EC0D6CBE7B0FA9"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\dismcore.dll.mui",
+        "entry": "fil87ab5b464c6c779fd524c2d14ffd3b69",
+        "size": 8192,
+        "sha256": "85BDBCED0AA5FA7E51A19612D6A8DB0F89476D231673523025F3882AAF0B778D"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\dismprov.dll.mui",
+        "entry": "fil163560af49bad1808c59542514d713c9",
+        "size": 2560,
+        "sha256": "FB53C8DE2D4A6278523CCB81B0A1B31FC9D36784B958B32B5DDD8E8143702DE1"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\ffuprovider.dll.mui",
+        "entry": "fil00d07fc4ce2f705fe1fb8d79edf4c2b8",
+        "size": 11264,
+        "sha256": "ED31BA84E19D87ABC379298670D42320CA2A02C11BC7FCB572324DB8DC56AAF2"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\folderprovider.dll.mui",
+        "entry": "fil34b6fda3f9ba4c8db099b28547060510",
+        "size": 2560,
+        "sha256": "B3E286350D33C95BA8BAA4BEA9305ECB2A93E4136686A0753F96D1BA6045B0D7"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\imagingprovider.dll.mui",
+        "entry": "filb7c173f53276512846da49677a35f0a8",
+        "size": 21504,
+        "sha256": "653BBE865CCDA770E2A3DFD85989C63BD804084BE8A51435541D1895B9FFA4B3"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\logprovider.dll.mui",
+        "entry": "filc416fdb11292558926ec3da59de64cb8",
+        "size": 6656,
+        "sha256": "3E3902970CC1860D187E91FA1610D276CAF3A65495AA8C89EBC72B182E0076FF"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\VHDProvider.dll.mui",
+        "entry": "fil3d0380d7b59434c8c096053ea7361c92",
+        "size": 9216,
+        "sha256": "00D8C7F9731329BF72FDC3BA73921182D8E73F528E9FA0BA358B0652B7C513EC"
+      },
+      {
+        "name": "amd64\\DISM\\de-de\\wimprovider.dll.mui",
+        "entry": "filfa3d5224ea6c4de752b3dea9cdf18bb9",
+        "size": 32768,
+        "sha256": "0EBAA904CE9F7211E4FBF2408B7E013AEDCD05810ABDA6CF1399FD56DBD0AE54"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\dism.exe.mui",
+        "entry": "fil7c033ec327a343716bb08b8c17bd44c0",
+        "size": 35328,
+        "sha256": "7725783540017EA3D4B19E8449643F8FC8254D6E8ED2E832F554B5A6E0624410"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\dismapi.dll.mui",
+        "entry": "fil7771e2cc6681fa897c60600ef21ff70b",
+        "size": 5120,
+        "sha256": "D4F3872077911632D215574A6E01358927C4533ED28961E50F00F859534B5954"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\dismcore.dll.mui",
+        "entry": "fild918f79247f3daea13d2fdb78c3e9d58",
+        "size": 8192,
+        "sha256": "277F6605329102B078608B85741BBAA96BEE5AFDE53CF6949625721CEF2EF817"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\dismprov.dll.mui",
+        "entry": "fildbfae3670565e361a08a0f43994934e3",
+        "size": 2560,
+        "sha256": "FE1CD242466ACDA10719E62122B64416A8E02C5F64EF5633B91A5EB4E2AD93BD"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\ffuprovider.dll.mui",
+        "entry": "fil416f529eaacd697e2f0b35abd09a6031",
+        "size": 10240,
+        "sha256": "D395F9817729CB06AD3EB852EE719EC3C6FD192C37B5987FDF0014395AD2B5D9"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\folderprovider.dll.mui",
+        "entry": "filaf85a70c5eb1280e492cc555319efd74",
+        "size": 2560,
+        "sha256": "6103A317B4605CF4291B88AADD1291F3C72AED7D08B599AF7C889C60C000AD15"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\imagingprovider.dll.mui",
+        "entry": "fildc59fe3b6adda0f62a8eb967e925e342",
+        "size": 20480,
+        "sha256": "56DC5245F5578D28484A1164156DAE490DABD9B55CF2B364D73D2EEE5D23C2EB"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\logprovider.dll.mui",
+        "entry": "file474737d19164cd657caec9ef40c24ba",
+        "size": 6656,
+        "sha256": "71FB2B0A660864621D9D2871FE793FD418F712BBFC1838C45A9248F130204FA4"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\VHDProvider.dll.mui",
+        "entry": "fil95e71e5f21d32dd212e600377a9e4047",
+        "size": 8704,
+        "sha256": "9BA50C1A88938C302F6916FC127FD46212078B03A0B9652DD0B29B2E109FB93B"
+      },
+      {
+        "name": "amd64\\DISM\\fr-fr\\wimprovider.dll.mui",
+        "entry": "fil05bac0a81a50be9e571cdf63bbe9c4e6",
+        "size": 32256,
+        "sha256": "B3C3C051581BBA68EA728A3C6AA23544C2EC166EBCD71673CB331CECA833F99E"
+      },
+      {
+        "name": "amd64\\DISM\\zh-tw\\dism.exe.mui",
+        "entry": "fil54902bad9d6f6e6a74a3b03698e90a9c",
+        "size": 16896,
+        "sha256": "EFE6E3E6A597781CE941BEB774A8105084D3D3990B3AB5299D8189489F2AA2A3"
+      },
+      {
+        "name": "amd64\\DISM\\zh-tw\\dismapi.dll.mui",
+        "entry": "filb5d6923952566ba71543a47fbec94d52",
+        "size": 5120,
+        "sha256": "4EBB04440F6096BD88C037BDF93B94334CEC77D354AE589E095033696005254B"
+      },
+      {
+        "name": "amd64\\DISM\\zh-tw\\dismcore.dll.mui",
+        "entry": "fil4889ff3df8514ce5f4034ce894cd3979",
+        "size": 4608,
+        "sha256": "DFEA73EC5A6F67A73E0C4E415D899466ED9DB87033A774F54DEEA8FED8066533"
+      },
+      {
+        "name": "amd64\\DISM\\zh-tw\\dismprov.dll.mui",
+        "entry": "fil91072ff89fee98c4b078d633bd95609d",
+        "size": 2560,
+        "sha256": "EEB0F636C1A0FA555B02557F3CECDB2D66A1D4E345B53D191B21CF5086621764"
+      },
+      {
+        "name": "amd64\\DISM\\zh-tw\\ffuprovider.dll.mui",
+        "entry": "file1e9100f0a6e03305af32efb26262465",
+        "size": 7168,
+        "sha256": "4B873733C327051D6429D273DB06A181173FCEA27543E0346DADCC09A2536B08"
+      },
+      {
+        "name": "amd64\\DISM\\zh-tw\\folderprovider.dll.mui",
+        "entry": "fil0722816d1d0c93cd9a648dad45c6e8e2",
+        "size": 2560,
+        "sha256": "CEBD715095EA61E748FB53E5DC599763F929628D19976FB0677CD58196830090"
+      },
+      {
+        "name": "amd64\\DISM\\zh-tw\\imagingprovider.dll.mui",
+        "entry": "fil2926d438a9498ac27477c6daab84539c",
+        "size": 12800,
+        "sha256": "E763811142C295531DC560F33126AA0F45391EE8ECEAB531D86FE27CB9C0256F"
+      },
+      {
+        "name": "amd64\\DISM\\zh-tw\\logprovider.dll.mui",
+        "entry": "fil1e9d0ef9384e4d0f68ef23f21782cb5b",
+        "size": 4096,
+        "sha256": "133B1B8FF2CC19D9B2A6FE107AFFB2D4AB27656622B8F8B56B83C9F332A64680"
+      },
+      {
+        "name": "amd64\\DISM\\zh-tw\\VHDProvider.dll.mui",
+        "entry": "fil358979cd168546134acdd6f994f30604",
+        "size": 4608,
+        "sha256": "265969A76D50CC0781A5E82A63E70CC17282E2B68443D26C2BCCE001758F070E"
+      },
+      {
+        "name": "amd64\\DISM\\zh-tw\\wimprovider.dll.mui",
+        "entry": "fil4f80b47f8dbd830ee3f8bf0bbe82887e",
+        "size": 18432,
+        "sha256": "502A45EC6C36C2E550A2BD5936625D38F2172FD4E6D4662D1D9D50476203CB07"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\dism.exe.mui",
+        "entry": "file07628f46e4502652a135a692837cc89",
+        "size": 16896,
+        "sha256": "6E7F42DDA86DA944A64AD3F526287468EC6DD7B0AAEA56CFAF0EF346B2B71C7B"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\dismapi.dll.mui",
+        "entry": "fil32a61cb93a00fbaec83dcd78bd04f656",
+        "size": 5120,
+        "sha256": "F7E537492A865871E16424FD45291BDB8E37D2ADF5617D006A9C161796B00DB3"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\dismcore.dll.mui",
+        "entry": "fil7abe1f172db3ff125dacfe642ee969bc",
+        "size": 4608,
+        "sha256": "7E69116B6E5485B4BD538CB933B4A06D874A5BCEA62AC162F95C48218CDF0264"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\dismprov.dll.mui",
+        "entry": "fil1ea29e6310a76110cf2fdcf848c0c5f5",
+        "size": 2560,
+        "sha256": "DB098446C72B46018BD30A3092B1554BD626F62D3518207083BCAB3FCC12CAB9"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\ffuprovider.dll.mui",
+        "entry": "filaa43c4f00b748ce6ddb700ff5a825cb9",
+        "size": 7168,
+        "sha256": "1EE2C5EBD84FE7985E2B62DD4B7FA855BAB519F36B6726D9F8D6142A5E18F1BE"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\folderprovider.dll.mui",
+        "entry": "filc2a78a760bf00e8cb4feae3b8d91cd20",
+        "size": 2560,
+        "sha256": "DB311E12C51B765FA009524D3377007495529D63912A30D9AF05C21A7E31493F"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\imagingprovider.dll.mui",
+        "entry": "fil8fb54b93dbd1a67a2384d4a4cf38ebd9",
+        "size": 13312,
+        "sha256": "9CF0AC527D42DB501E38793DB0B87AFD10DB3AB414FA208129394F7CFC4660B9"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\logprovider.dll.mui",
+        "entry": "fil0c9435b8a8197a1d1e13955fb9469c98",
+        "size": 4608,
+        "sha256": "F68E01694E35012AC49792145B8CF31FDD8748D265F5A8501D6804C7D2BA017F"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\VHDProvider.dll.mui",
+        "entry": "fil18a0a8a353c8f4dea78f39dc1db5bb30",
+        "size": 4608,
+        "sha256": "8F652002F9DBA0E7CB52945D928A464E1704A1BF5B60C31638ABA073141F3F6D"
+      },
+      {
+        "name": "amd64\\DISM\\zh-cn\\wimprovider.dll.mui",
+        "entry": "fil542b8c2c7d74e14469d46c191015acec",
+        "size": 18944,
+        "sha256": "C6D6440352B8FC2A3DCB47A7F0167D5A31FED46F14F7444D2A1A49B38D0558C0"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\dism.exe.mui",
+        "entry": "fil1481931406c79d11fa64acef0b7bf4de",
+        "size": 30208,
+        "sha256": "DA44415693131F8F5978EF1765164B6D83F002786F8625972E32D9291ED3BE06"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\dismapi.dll.mui",
+        "entry": "filf89f2e99085870cf245541c7c51766bb",
+        "size": 5120,
+        "sha256": "0C04A4F343F717F3EDDEDAD85EF7384B5F8DBA2E447EA760EAD9F048B2E6C4FC"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\dismcore.dll.mui",
+        "entry": "fil24ece41a209945a00a1ffbdc75f9019f",
+        "size": 7680,
+        "sha256": "EAD35DA62AB0ABD66917491882DC99F752F2AB2F47DBB4DB7186B563A605BD40"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\dismprov.dll.mui",
+        "entry": "fil7288fefe48138ed62dd54cbf9f05bb3f",
+        "size": 2560,
+        "sha256": "595E94E605556DDEF9246A4D59E1351DA41DA8548F8D0A7390AC295A33A9D565"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\ffuprovider.dll.mui",
+        "entry": "fil561c80b97ba3200ec6b1ee5b8934e1dc",
+        "size": 9728,
+        "sha256": "92F851BF3E77861987E15E05857287ABF94CF7C82A3766F2FAFC3DEF2FF989F5"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\folderprovider.dll.mui",
+        "entry": "filb23a0f699b4a1df4619cacd283f19b27",
+        "size": 2560,
+        "sha256": "9FC954431D42FDCE237908AACCD7064C7B15B6EC4F57E0CD9032F9AEDAA327CF"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\imagingprovider.dll.mui",
+        "entry": "fil533f02f47e595caabe7943f4d3baf135",
+        "size": 18944,
+        "sha256": "68556182E142F48E154414C1A4833BF5870C8ABD03542A9E2282D3AF5F5E9ECA"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\logprovider.dll.mui",
+        "entry": "filb67e2312fbf5d3e5990c36ae967a0611",
+        "size": 6144,
+        "sha256": "2A454A2F2BE5BA2C2916D4EFC0287B8E947344C71531E0FB71F0644FFB86D73E"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\VHDProvider.dll.mui",
+        "entry": "fila80c2f1246ed9f7ced78801fbd0a8a5b",
+        "size": 7680,
+        "sha256": "2E3F078FDB9A84F9C7BC8B76DB917D2271B6AC1C99BDFC998728790B16C5FEF5"
+      },
+      {
+        "name": "amd64\\DISM\\en-us\\wimprovider.dll.mui",
+        "entry": "fil5f7f81c1ebd058aae5cfd35cdea5177d",
+        "size": 28160,
+        "sha256": "D71216B2415A3E79999B57422D243C410B9ECE46C339360E8F4062D299B307B3"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\dism.exe.mui",
+        "entry": "fil558c21f188cd84cc98b93cb2c76a4f8d",
+        "size": 33280,
+        "sha256": "0DC1421870E56652A787B12F4E3747C4B95C65A09BF4B50B0BEEB30A3E3FD91B"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\dismapi.dll.mui",
+        "entry": "filb49f29b1e48148bf7654241b095f8d81",
+        "size": 5120,
+        "sha256": "7AE77DF43C5469ED3AC8C870082D9FCECE9EBB10C0AB4346EE0A43EF4CAB111F"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\dismcore.dll.mui",
+        "entry": "filff50acbf5aa3e831c39e10e1842ec138",
+        "size": 7680,
+        "sha256": "511B16DA64DCD88AD2C7CAA836E59D51428A7F6D68D2C4C30ABFF320131CB04B"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\dismprov.dll.mui",
+        "entry": "filb46e2f4909f1be02a2f8871da0ca7ea8",
+        "size": 2560,
+        "sha256": "0F221FDF4FA0055BDF9A677B63CD2187721CAE673C02843A33FA3F741BA2891E"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\ffuprovider.dll.mui",
+        "entry": "fild7094cb63608e00e8b35902851c72d5d",
+        "size": 10240,
+        "sha256": "0BCC914EB1A536A4BBCFAFA57D976F90A6AFF077D1D9F3A4129E5510F5418951"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\folderprovider.dll.mui",
+        "entry": "filb8bd562498de4d0395f979ae08cd6049",
+        "size": 2560,
+        "sha256": "1177123C85DF36289AD1EC76D8DF7ABFDDD9A342899457AE3C8BFE3559CC0712"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\imagingprovider.dll.mui",
+        "entry": "filad1fc34ad5e93a936af33bf908761fe0",
+        "size": 20480,
+        "sha256": "C938346675686EDD0201D85D95D074047865326DE3693993AA4EA6AF8C862841"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\logprovider.dll.mui",
+        "entry": "fil56cef7cb259b601adceea7a0f1099fff",
+        "size": 6144,
+        "sha256": "3F5FF3EBCF15961B6BC4B02E320BE5E4402B11EFEAD5D39272472E02B1C1E5C6"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\VHDProvider.dll.mui",
+        "entry": "fil1ccfe4939d8a138fc9e7459061612ca8",
+        "size": 8192,
+        "sha256": "6962B9475F5E21131A0BA4C8F51E175732D0702A10634143450B66EEFA3B2DC7"
+      },
+      {
+        "name": "amd64\\DISM\\es-es\\wimprovider.dll.mui",
+        "entry": "filf267683923a0ef42c8d10caaa538ca6c",
+        "size": 31744,
+        "sha256": "0985FC44A053DC1E6970F08329BE2B161CCBEA4217FD724DC9B4FCE509AC3144"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\dism.exe.mui",
+        "entry": "fil9b5489937ea77249d83df30b0cd367b0",
+        "size": 36352,
+        "sha256": "BA5298E7D0D023E2C38F10FD3BCC19B64C826ED095691A57EF975626C5231215"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\dismapi.dll.mui",
+        "entry": "fil4cc8cbaa7dc08db0a6efcdfd3df05810",
+        "size": 5120,
+        "sha256": "A99A91386A1588F899832C36EAD104DBE0B47658857F58B8265CACD6E9C38C19"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\dismcore.dll.mui",
+        "entry": "fil1e0bc4e08fb94f1d2a96631de041e5ae",
+        "size": 8704,
+        "sha256": "C8EF600F8C7859E79E17CA74B9922EB2D42132BC1BA1FA77E80E3F328E028905"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\dismprov.dll.mui",
+        "entry": "fil521d9e058d0315f050ceb58a6f7d8ada",
+        "size": 2560,
+        "sha256": "A0C1EE04D0FDB0344EE1948A8E9E07554CA7931A21C40C3CF65908A9638EA49C"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\ffuprovider.dll.mui",
+        "entry": "fila10435f8093dcc95e4a0e3e3b7887e99",
+        "size": 10752,
+        "sha256": "308FAB91E743C31790638B399710FF266572E1A8DA6AB2AC7013F68BE79BD3E5"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\folderprovider.dll.mui",
+        "entry": "fil5cbc2d0c17b5452e84daffe96d40bbfd",
+        "size": 2560,
+        "sha256": "8E463AB8D234D2843150C1368B7A31B9D2353CC47787705A25D4B51E0857E3F0"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\imagingprovider.dll.mui",
+        "entry": "filde2565c80955e3ce46841c7fba63bf0b",
+        "size": 20480,
+        "sha256": "127D9995D478965919A2236956D0950330EA00D1964DD05BF7E91A2825809CB0"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\logprovider.dll.mui",
+        "entry": "fil8f5bac05a98307a2867240cc2b139301",
+        "size": 6656,
+        "sha256": "B45CC71434B4B2C4552BC389F840B85FEED2B14B755F05A79B4C916C5BE86627"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\VHDProvider.dll.mui",
+        "entry": "fil95d37e5b79e17cf12672823c86b88644",
+        "size": 8704,
+        "sha256": "87419601CED23CE78EA7E29B67A4B3D944B265E5A6E6D15F544C98C5755A897D"
+      },
+      {
+        "name": "amd64\\DISM\\it-it\\wimprovider.dll.mui",
+        "entry": "filf80ad0e0e74ccbe3ac24996e06e6c702",
+        "size": 32256,
+        "sha256": "20955378D5DA4135E8309AFEBD41D2E1BDC1F7ABCE5B271EDC49004690F7B12B"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\dism.exe.mui",
+        "entry": "fil2f5f942a6e4dd738a75663d60afc322f",
+        "size": 31232,
+        "sha256": "1E4572C3CEA36ACD523A51BEF81CFEF9C082669B68A15EBB6962F3C2146694C6"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\dismapi.dll.mui",
+        "entry": "filee880624f76e562ea4281b07ad23c3d9",
+        "size": 5120,
+        "sha256": "F0D9660C6BCFFCF22002EFB7CDF6D9A868CBE51B1D396FBBDA6CE854FCFD8B66"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\dismcore.dll.mui",
+        "entry": "fil8ab295151f7a58279b4db3ebda2c54b0",
+        "size": 7680,
+        "sha256": "1D2309E078602FA2FFF4D658733707AB4E93267560E548C7598DB5EBAA809545"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\dismprov.dll.mui",
+        "entry": "fil7008980227acd335f1745c5150f001a3",
+        "size": 2560,
+        "sha256": "C1CD8FFD0A5EB5F791BBDC7EDC051CB579078AAC090B89B372F798A854920505"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\ffuprovider.dll.mui",
+        "entry": "filffb50ed8bae3474d196b2477f62c5045",
+        "size": 10240,
+        "sha256": "BD9E93E001F9452EA128C566B9C62EAADA69C8677C01BE821085BD143D45204F"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\folderprovider.dll.mui",
+        "entry": "fil43013a95f35d0bf7471637e028fc392c",
+        "size": 2560,
+        "sha256": "620617C997CFAFAB8139AC7DF674061C464EAF276E8B2D5365D562DA3F40FAB9"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\imagingprovider.dll.mui",
+        "entry": "fil7f7b3119172a592989a1ee0de5d7cc6c",
+        "size": 19968,
+        "sha256": "76229E1A7E360BFF81A2983CBD1C976BA33F7C21559A0C7AA2FD52BC51A1D818"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\logprovider.dll.mui",
+        "entry": "fil515fd150c058aa932ed92bb441b56340",
+        "size": 6144,
+        "sha256": "DED324C631400208EDFB3065F4321C4092F86F68D80147F252EA6E4EB3D97A03"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\VHDProvider.dll.mui",
+        "entry": "fil434420006e84d2887c8cba4c489b7dc4",
+        "size": 8192,
+        "sha256": "FEF51F34C2966B4E000238140E99F2F5259BBE42878784685FD242F71DF686CF"
+      },
+      {
+        "name": "amd64\\DISM\\pt-br\\wimprovider.dll.mui",
+        "entry": "fil25b3227015530b952a619e44b2b6f4ed",
+        "size": 30208,
+        "sha256": "02961FE2B03C04C99DA11163EDAD697758E5653AD6E70E5CDCAD19AB11AD0E45"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\dism.exe.mui",
+        "entry": "fild9672343c29aeecaef7630408c7d1b48",
+        "size": 20480,
+        "sha256": "612426355640B91BE05E5F14B2CD1ABE09AEB18FA41621A65E4DAFDF92742DCC"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\dismapi.dll.mui",
+        "entry": "file1a4f2ca3aba44501fd77c353bef7a74",
+        "size": 5120,
+        "sha256": "2C0EB650C8CC9B8B0335A58E86C4B9C185D7DCF0551687E3483473590F3CD37D"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\dismcore.dll.mui",
+        "entry": "fil9faf020497d276abb8ff275736a3816a",
+        "size": 5120,
+        "sha256": "D55B07215B23B414A38A63EA9D1929CD7B841CA4B3A31786850D9FDEE364C69E"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\dismprov.dll.mui",
+        "entry": "filbc5ac5e6070bfe20c7af48f66e65262f",
+        "size": 2560,
+        "sha256": "23F1C264E1E2AFB6B16F3C7453752BC1628A3CAE96366B8B2A2765D18057AB62"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\ffuprovider.dll.mui",
+        "entry": "fila36c29a23646f6ad61e7a37f23a09ab1",
+        "size": 7680,
+        "sha256": "4C51BEEC216F2EFD5270C9CFF557F464C6C4D0820CA8B0165E8FAD7990725690"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\folderprovider.dll.mui",
+        "entry": "filf359cb7adbbae0e9c5794254d40d013e",
+        "size": 2560,
+        "sha256": "A444113CD02C66B3795DBD2CBD71B34DE03D885B884A20BD22A5694CAEA187EC"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\imagingprovider.dll.mui",
+        "entry": "fil8ae308ad428f9d65a20fb0ce470b1556",
+        "size": 14848,
+        "sha256": "91B682C6689C0021D4280939089E46BB18CC2D3EC878E3BAC5BB3A7363611A07"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\logprovider.dll.mui",
+        "entry": "filabe529fb0b8633a8f781b5fd5c8a8eeb",
+        "size": 4608,
+        "sha256": "0D21CD84A834FA40BB4B39EF4997F1A0A960D816048599CBD4BA15A03ED00BE7"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\VHDProvider.dll.mui",
+        "entry": "filf627de3629ae62b6a32de896f9dc96ee",
+        "size": 5632,
+        "sha256": "69F5E8F5F4B94770DC7C7045240F0DDDA33127CCA7B7AFCC0EA8C5C9C73EE559"
+      },
+      {
+        "name": "amd64\\DISM\\ko-kr\\wimprovider.dll.mui",
+        "entry": "fil2e101031962c00a675b0c07fb0afba48",
+        "size": 21504,
+        "sha256": "17FA42ECDFCD071BDCC7B5799F66AE4F33517A3B6D3FD4A96A3D783A2B39CAAF"
+      },
+      {
+        "name": "amd64\\DISM\\ja-jp\\dism.exe.mui",
+        "entry": "filf044a8eaa164a53fa3a6c25600b2c551",
+        "size": 21504,
+        "sha256": "2C2CF3D29916B0643D541EB273962CD668BB5BD1C2F370271616B05DC02C10DF"
+      },
+      {
+        "name": "amd64\\DISM\\ja-jp\\dismapi.dll.mui",
+        "entry": "fil8f884f818ccac06d8fdab78d74cf892c",
+        "size": 5120,
+        "sha256": "357656CCE50E7BB1F1B1A4A0F6A484A7515BC827B6B4293020515604B24AC99D"
+      },
+      {
+        "name": "amd64\\DISM\\ja-jp\\dismcore.dll.mui",
+        "entry": "fil5d6434d91b54f1cc4a40c85186b2f5cc",
+        "size": 5632,
+        "sha256": "66A5E6ED49A819DCE97F6BF9B70B0C87CC545A35D3C8E0B810CDBDED91C12334"
+      },
+      {
+        "name": "amd64\\DISM\\ja-jp\\dismprov.dll.mui",
+        "entry": "fil51efc102dafad4179358725c9c3d9088",
+        "size": 2560,
+        "sha256": "7475307A89E91D703E11B270136103F55F909A4C5C2A7D909E6F484D0B45B867"
+      },
+      {
+        "name": "amd64\\DISM\\ja-jp\\ffuprovider.dll.mui",
+        "entry": "fil8e6b97117bb4918b8b4f415e0414bb13",
+        "size": 8192,
+        "sha256": "A2EBA60042B090593A7AA2478408593AF0ABB9540017144673AD9460DB589B0A"
+      },
+      {
+        "name": "amd64\\DISM\\ja-jp\\folderprovider.dll.mui",
+        "entry": "fil4bdf946743763900e1bfeaf646c3c800",
+        "size": 2560,
+        "sha256": "0F6DBA8A667EDE81A08C5929FE1E0EE5A90AD327EF795C695B59613CD02FFC80"
+      },
+      {
+        "name": "amd64\\DISM\\ja-jp\\imagingprovider.dll.mui",
+        "entry": "filf355c654b54f338a1843dc74f825ed1d",
+        "size": 15360,
+        "sha256": "96F054B276D4A762A581FEC04A143EC37396A74C3143C9DF126CC90AAA2906FC"
+      },
+      {
+        "name": "amd64\\DISM\\ja-jp\\logprovider.dll.mui",
+        "entry": "filbcecde734dab43fa1f263af5cbf470dd",
+        "size": 5120,
+        "sha256": "FDE220682F276AC4261377D883D8362FC6584963C9E38902EB4168C09BD8EB7D"
+      },
+      {
+        "name": "amd64\\DISM\\ja-jp\\VHDProvider.dll.mui",
+        "entry": "fil4e23cbe67ca60491cde377215f0d2b90",
+        "size": 5632,
+        "sha256": "B50BC1705DF2F52CE6C258AACDF6A1AEF170C456104DC99BDBDB3F72DF6D9BCC"
+      },
+      {
+        "name": "amd64\\DISM\\ja-jp\\wimprovider.dll.mui",
+        "entry": "fil74b792687cdebbb200c3b9aee52e928f",
+        "size": 22016,
+        "sha256": "A35DEC553F90865820A3FE293AB362A88DF6BB6A77F0F5A25FA461D653972C9E"
+      }
+    ]
+  },
+  {
+    "name": "bbf55224a0290f00676ddc410f004498.cab",
+    "sha256": "4F6351FE31FF58AA5EF81E407EF74071B149F0B42E200B4C036398C1068D687B",
+    "files": [
+      {
+        "name": "amd64\\Oscdimg\\oscdimg.exe",
+        "entry": "fild40c79d789d460e48dc1cbd485d6fc2e",
+        "size": 154024,
+        "sha256": "D2709F8099DDD202BC41BCB399ECD5638503C6466F416D1A321769AF83A70C3A"
+      }
+    ]
+  },
+  {
+    "name": "bf7b6300431984daf850cc213043c7eb.cab",
+    "sha256": "D1BD734E075476B424F1BF124B5A5403111BF824E41C2932E957D66AA5C3155D",
+    "files": [
+      {
+        "name": "amd64\\Oscdimg\\efisys.bin",
+        "entry": "fil7b9ccf20a1eafdd2e70d4e809b027e3d",
+        "size": 1474560,
+        "sha256": "BF7925D541E55947D89DE32FB39D2D9EB2F68087967086FFE79A78BB23F39246"
+      },
+      {
+        "name": "amd64\\Oscdimg\\efisys_EX.bin",
+        "entry": "fil2041ed1cb2cecc505c5644040dd2d958",
+        "size": 1474560,
+        "sha256": "9889C6B0608A4215F095445EC511D31F16366E5F2F484E28C74194B4530FA9E5"
+      },
+      {
+        "name": "amd64\\Oscdimg\\efisys_noprompt.bin",
+        "entry": "fil449d57a492af92416002a31c2676d95a",
+        "size": 1474560,
+        "sha256": "28EA0B9784A4FA23E22DE752A08E2EC7B42235AB7BD68F576067B6DE3899653C"
+      },
+      {
+        "name": "amd64\\Oscdimg\\efisys_noprompt_EX.bin",
+        "entry": "filea358cebe7c9f014804bf1b5667282b7",
+        "size": 1474560,
+        "sha256": "9A2ADB873F9401D329C970A22B7EAE3D72734668347BFC5E445E80DEB1C26757"
+      },
+      {
+        "name": "amd64\\Oscdimg\\etfsboot.com",
+        "entry": "fil7aeefbb301038b471aa8f11225062ad4",
+        "size": 4096,
+        "sha256": "F425E135AAC26B55E2BAC655E62E2CE0B16255226C583D9AB43B2E93E8A6D932"
+      }
+    ]
+  },
+  {
+    "name": "d2611745022d67cf9a7703eb131ca487.cab",
+    "sha256": "A74E6ADF3A47B6DCFD4D3B1276F2F5E9337F589769F422DB4F2E3BD94F439759",
+    "files": [
+      {
+        "name": "amd64\\DISM\\WimMountAdkSetupAmd64.exe",
+        "entry": "fil7d30d87b7ebcca3d7a4b95d331b210e6",
+        "size": 95704,
+        "sha256": "1CE5F77DF091024B1C0E7D888C8A9FB728BAA4BEB17F4E7CA82D2FA4445A39C2"
+      },
+      {
+        "name": "amd64\\DISM\\wimmount.hiv",
+        "entry": "filfbc9b981ef7793429883c85df4117cd3",
+        "size": 8192,
+        "sha256": "72057AF092E42A15799EE3E2F937BF8775340B65E375E6190768CF8B36912379"
+      },
+      {
+        "name": "amd64\\DISM\\imagex.exe",
+        "entry": "fil4927034346f01b02536bd958141846b2",
+        "size": 940456,
+        "sha256": "273C5D00CD8F838CA578F0886543780C5456FBE39D1720A99961CA95C1FC622C"
+      },
+      {
+        "name": "amd64\\DISM\\wimgapi.dll",
+        "entry": "filbce32eb05faf5e2ec0537a0ccd32f04e",
+        "size": 915880,
+        "sha256": "9F1046EC92E82D9D48B9010E6E3D4AAC16E3E068661F9D8273B88321B5D7593C"
+      },
+      {
+        "name": "amd64\\DISM\\wimmount.sys",
+        "entry": "fil468e14f4b37636acb529da9d11b55362",
+        "size": 79312,
+        "sha256": "65DD254615A3654E0CAFEAD0EEB6A44FF79E3508DDCA31E3EF2D8F3AD9E8528F"
+      },
+      {
+        "name": "amd64\\DISM\\wimserv.exe",
+        "entry": "fil56c851945da6dfbb42939c1096ab33b5",
+        "size": 657848,
+        "sha256": "2D7760D0CC56F3A104D76BA239CA25A4AE293754A0AA091E1725215E438F2849"
+      }
+    ]
+  },
+  {
+    "name": "fdfb8cfc2e4d170431fb6b8c67210672.cab",
+    "sha256": "03D871D6EFD9550D975165FCB8FFA0A4CC34CBFF647C49C1753E19D20D42EE97",
+    "files": [
+      {
+        "name": "amd64\\DISM\\cimfs.dll",
+        "entry": "filed092e3a9af6ac961aa9e4df65fa6c78",
+        "size": 357840,
+        "sha256": "E160BAA02CC686A9F3518B5DB44FF62C6B3FEE8BA83CB937E8EB48D6AB898FD7"
+      },
+      {
+        "name": "amd64\\DISM\\cimfs.sys",
+        "entry": "fil1b11b206fc3964237f2c8bbef72bf0df",
+        "size": 288232,
+        "sha256": "4E160D03AABBD38670749FC3F948647303064418585763496ACB3795C67B91F3"
+      },
+      {
+        "name": "amd64\\DISM\\UnionFS.hiv",
+        "entry": "fil9ebcea407d5d1a159e4b8fe0670fb393",
+        "size": 8192,
+        "sha256": "0CB50CD4872509A15116ED3D2A390867C64ED5369860681897851A6AD52193FC"
+      },
+      {
+        "name": "amd64\\DISM\\UnionFS.sys",
+        "entry": "fil58aebb32fdc35a3b4a2510b73ea2bde6",
+        "size": 501224,
+        "sha256": "B4A79D926E3B34507C63B32B36F407A0D90CD5638EB39ECF3A45FA8F6E7730B8"
+      },
+      {
+        "name": "amd64\\DISM\\UnionFSApi.dll",
+        "entry": "fil2be67719001d9c51be32af0b9979351f",
+        "size": 255448,
+        "sha256": "048CE239F68D68648190C19826F1F7B7449E4711BCF86BD871FC6A988B7426BB"
+      },
+      {
+        "name": "amd64\\DISM\\WofAdk.hiv",
+        "entry": "fil21b8e7f7d2e5d4646cff984fc1e6266e",
+        "size": 8192,
+        "sha256": "9BCF55FFB780BD505808B6C0084203DE1E88F9EA33D1C036A527F19337965187"
+      },
+      {
+        "name": "amd64\\DISM\\wofadk.sys",
+        "entry": "fil50d4af1a34c5b86a045ef5432a18a0d5",
+        "size": 271832,
+        "sha256": "2AF4058BC018BEA41B4A3A5CB4BE6F5F3C639B2CF605DE3C05DB2FA18BB55362"
+      }
+    ]
+  }
+]
